@@ -3,20 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>CABT KELAS 4  SDN GBR 01</title>
+    <title>CABT KELAS 4 SDN GBR 01</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        html, body {
-            width: 100%;
-            min-height: 100vh;
-        }
+        html, body { width: 100%; min-height: 100vh; }
 
         body {
             font-family: 'Inter', sans-serif;
@@ -28,10 +21,8 @@
         body::before {
             content: '';
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
             background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><path fill="rgba(255,255,255,0.1)" d="M100 0L200 100L100 200L0 100z"/><circle cx="100" cy="100" r="30" fill="rgba(255,255,255,0.05)"/></svg>');
             background-size: 60px;
             pointer-events: none;
@@ -63,8 +54,7 @@
         }
 
         .logo-img {
-            width: 100px;
-            height: 100px;
+            width: 100px; height: 100px;
             object-fit: cover;
             border-radius: 50%;
             background: #f8fafc;
@@ -100,9 +90,7 @@
         }
 
         /* ==================== ROLE CARDS ==================== */
-        .role-selection {
-            margin-bottom: 60px;
-        }
+        .role-selection { margin-bottom: 60px; }
 
         .role-selection h2 {
             text-align: center;
@@ -154,10 +142,7 @@
             margin-bottom: 10px;
         }
 
-        .role-card p {
-            color: #475569;
-            font-size: 0.9rem;
-        }
+        .role-card p { color: #475569; font-size: 0.9rem; }
 
         /* ==================== SEARCH SECTION ==================== */
         .search-section {
@@ -195,13 +180,9 @@
             margin-bottom: 30px;
         }
 
-        .search-input-group {
-            flex: 1;
-            min-width: 200px;
-        }
+        .search-input-group { flex: 1; min-width: 200px; }
 
-        .search-input-group input,
-        .search-input-group select {
+        .search-input-group input {
             width: 100%;
             padding: 14px 18px;
             border: 2px solid #e2e8f0;
@@ -212,8 +193,7 @@
             font-family: 'Inter', sans-serif;
         }
 
-        .search-input-group input:focus,
-        .search-input-group select:focus {
+        .search-input-group input:focus {
             outline: none;
             border-color: #3b82f6;
             box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
@@ -273,9 +253,7 @@
             border-radius: 0 0 24px 24px;
         }
 
-        .result-scroll::-webkit-scrollbar {
-            height: 10px;
-        }
+        .result-scroll::-webkit-scrollbar { height: 10px; }
         .result-scroll::-webkit-scrollbar-thumb {
             background: #3b82f6;
             border-radius: 6px;
@@ -305,9 +283,7 @@
             color: #1e293b;
         }
 
-        .result-table tr:hover {
-            background: #f8fafc;
-        }
+        .result-table tr:hover { background: #f8fafc; }
 
         .nilai { color: #10b981; font-weight: bold; }
         .nilai-rendah { color: #ef4444; font-weight: bold; }
@@ -318,7 +294,6 @@
             color: #64748b;
         }
 
-        /* ✅ Info total nilai */
         .total-info {
             display: flex;
             flex-wrap: wrap;
@@ -338,9 +313,7 @@
             font-weight: 600;
             color: #1e293b;
         }
-        .total-info .badge span {
-            color: #3b82f6;
-        }
+        .total-info .badge span { color: #3b82f6; }
 
         @keyframes fadeInDown {
             from { opacity: 0; transform: translateY(-30px); }
@@ -349,34 +322,14 @@
 
         /* ==================== MOBILE ==================== */
         @media (max-width: 768px) {
-            .container { 
-                padding: 20px 12px; 
-            }
-            .header h1 { 
-                font-size: 1.3rem; 
-            }
-            .header .subtitle { 
-                font-size: 0.85rem; 
-                letter-spacing: 1px;
-            }
-            .role-card { 
-                width: 100%; 
-                max-width: 320px; 
-                padding: 30px 20px; 
-            }
-            .search-section { 
-                padding: 20px 15px; 
-                border-radius: 24px; 
-            }
-            .search-box { 
-                flex-direction: column; 
-                gap: 10px; 
-            }
-            .btn-search { 
-                width: 100%; 
-                padding: 14px;
-            }
-            
+            .container { padding: 20px 12px; }
+            .header h1 { font-size: 1.3rem; }
+            .header .subtitle { font-size: 0.85rem; letter-spacing: 1px; }
+            .role-card { width: 100%; max-width: 320px; padding: 30px 20px; }
+            .search-section { padding: 20px 15px; border-radius: 24px; }
+            .search-box { flex-direction: column; gap: 10px; }
+            .btn-search { width: 100%; padding: 14px; }
+
             .result-scroll::after {
                 content: '👈 geser tabel untuk lihat kolom lain 👉';
                 display: block;
@@ -392,16 +345,10 @@
                 width: 100vw;
                 max-width: 100%;
             }
-            
-            .result-table {
-                min-width: 750px;
-            }
-            
+
+            .result-table { min-width: 750px; }
             .result-table th,
-            .result-table td {
-                padding: 10px 12px;
-                font-size: 0.8rem;
-            }
+            .result-table td { padding: 10px 12px; font-size: 0.8rem; }
         }
 
         @media (max-width: 400px) {
@@ -423,7 +370,7 @@
                 <div class="subtitle">SDN Gambirono 01 | Tahun Ajaran 2026/2027</div>
                 <div class="tanggal-info" id="tanggalDisplay"></div>
             </div>
-            
+
             <div class="role-selection">
                 <h2><i class="fas fa-users" style="margin-right: 12px; color:#3b82f6;"></i> Login Sebagai</h2>
                 <div class="role-cards">
@@ -441,12 +388,12 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- ==================== PENCARIAN NILAI ==================== -->
             <div class="search-section">
                 <h2><i class="fas fa-search" style="color:#3b82f6;"></i> Cek Hasil Ujian</h2>
                 <p class="subtitle">Masukkan <strong>NISN</strong> untuk melihat <strong>semua nilai</strong> dari mata pelajaran yang sudah <strong>Dikoreksi</strong></p>
-                
+
                 <div class="search-box">
                     <div class="search-input-group">
                         <input type="text" id="searchNIS" placeholder="📋 Masukkan NISN" autocomplete="off">
@@ -455,7 +402,7 @@
                         <i class="fas fa-chart-line"></i> Lihat Semua Nilai
                     </button>
                 </div>
-                
+
                 <div id="resultContainer" class="result-container" style="display: none;">
                     <div class="result-header">📋 Hasil Ujian</div>
                     <div id="resultContent">
@@ -465,76 +412,102 @@
             </div>
         </div>
     </div>
-    
+
     <!-- 🔥 FIREBASE LIBRARIES -->
     <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-auth-compat.js"></script>
-    
+
     <script src="js/firebase-config.js"></script>
-    
+
     <script>
+        // ==================== KONSTANTA ====================
+        const URUTAN_MAPEL = [
+            'Pendidikan Pancasila',
+            'Pendidikan Agama Islam',
+            'Matematika',
+            'Bahasa Indonesia',
+            'IPAS',
+            'IPS',
+            'PPKn',
+            'PJOK',
+            'SBdP',
+            'Bahasa inggris',
+            'Bahasa Jawa',
+            'Baca Tulis Alquran'
+        ];
+
+        // Filter tampilan: buang nama yang isinya cuma jenis ujian/periode (mis. "ATS Ganjil")
+        function isNamaMapelValid(str) {
+            if (!str) return false;
+            const s = String(str).trim().toLowerCase();
+            if (!s) return false;
+            if (/^(ats|pts|pas|pat|ujian|ulangan|kuis|quiz|semester|susulan|remedial)(\s+(ganjil|genap))?$/i.test(s)) return false;
+            if (/(^|\s)(ats|pts|pas|pat)(\s|$)/i.test(s)) return false;
+            return true;
+        }
+
         // ==================== TANGGAL ====================
         function getHariIndonesia(dayIndex) {
             const hari = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
             return hari[dayIndex];
         }
-        
+
         function getBulanIndonesia(monthIndex) {
             const bulan = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
             return bulan[monthIndex];
         }
-        
+
         function tampilkanTanggal() {
             const now = new Date();
             const hari = getHariIndonesia(now.getDay());
             const tanggal = now.getDate();
             const bulan = getBulanIndonesia(now.getMonth());
             const tahun = now.getFullYear();
-            document.getElementById('tanggalDisplay').innerHTML = 
+            document.getElementById('tanggalDisplay').innerHTML =
                 `<i class="far fa-calendar-alt"></i> ${hari}, ${tanggal} ${bulan} ${tahun}`;
         }
-        
+
         document.addEventListener('DOMContentLoaded', tampilkanTanggal);
-        
+
         // ==================== CARI HASIL UJIAN (SEMUA MAPEL) ====================
         async function cariHasilUjian() {
             const nis = document.getElementById('searchNIS').value.trim();
             const resultContainer = document.getElementById('resultContainer');
             const resultContent = document.getElementById('resultContent');
-            
+
             if (!nis) { alert('❌ Silakan masukkan NISN Anda!'); return; }
-            
+
             resultContainer.style.display = 'block';
             resultContent.innerHTML = '<div class="loading-result"><i class="fas fa-spinner fa-pulse"></i> Sedang mencari data...</div>';
-            
+
             try {
                 // ========== CARI SISWA ==========
                 const siswaSnapshot = await firebase.firestore()
                     .collection('users')
                     .where('nis', '==', nis)
                     .get();
-                
+
                 if (siswaSnapshot.empty) {
                     resultContent.innerHTML = '<div class="no-result">❌ Data siswa tidak ditemukan. Pastikan NISN Anda benar.</div>';
                     return;
                 }
-                
+
                 const siswaDoc = siswaSnapshot.docs[0];
                 const siswa = siswaDoc.data();
                 const siswaId = siswaDoc.id;
-                
+
                 // ========== CARI SEMUA JAWABAN SISWA ==========
                 const answersSnapshot = await firebase.firestore()
                     .collection('answers')
                     .where('siswaId', '==', siswaId)
                     .get();
-                
+
                 if (answersSnapshot.empty) {
-                    resultContent.innerHTML = `<div class="no-result">📭 Belum ada nilai untuk siswa ini.<br><small>Silakan kerjakan ujian terlebih dahulu.</small></div>`;
+                    resultContent.innerHTML = '<div class="no-result">📭 Belum ada nilai untuk siswa ini.<br><small>Silakan kerjakan ujian terlebih dahulu.</small></div>';
                     return;
                 }
-                
+
                 // ========== FILTER SUDAH DIKOREKSI ==========
                 let selesaiData = [];
                 answersSnapshot.forEach(doc => {
@@ -543,50 +516,46 @@
                         selesaiData.push({ id: doc.id, ...data });
                     }
                 });
-                
+
                 if (selesaiData.length === 0) {
-                    resultContent.innerHTML = `<div class="no-result">📭 Nilai belum dikoreksi oleh guru.<br><small>Silakan tunggu koreksi dari guru.</small></div>`;
+                    resultContent.innerHTML = '<div class="no-result">📭 Nilai belum dikoreksi oleh guru.<br><small>Silakan tunggu koreksi dari guru.</small></div>';
                     return;
                 }
-                
+
                 // ========== KELOMPOKKAN PER MATA PELAJARAN (AMBIL TERBARU) ==========
+                // ✅ Buang nama yang bukan mapel (mis. "ATS Ganjil")
                 const mapelMap = {};
                 selesaiData.forEach(item => {
-                    const mapel = item.mataPelajaran || 'Tanpa Mapel';
+                    const rawMapel = (item.mataPelajaran || '').trim();
+                    if (!isNamaMapelValid(rawMapel)) return;
+
+                    const mapel = rawMapel;
                     const time = item.waktu?.toDate ? item.waktu.toDate() : new Date(0);
                     if (!mapelMap[mapel] || time > mapelMap[mapel]._time) {
                         mapelMap[mapel] = { ...item, _time: time };
                     }
                 });
-                
+
+                // Kalau semua data ternyata bukan mapel valid
+                if (Object.keys(mapelMap).length === 0) {
+                    resultContent.innerHTML = '<div class="no-result">📭 Belum ada nilai mata pelajaran yang bisa ditampilkan.</div>';
+                    return;
+                }
+
                 // ========== URUTKAN MAPEL ==========
-                const urutanMapel = [
-                    'Pendidikan Pancasila',
-                    'Pendidikan Agama Islam',
-                    'Matematika',
-                    'Bahasa Indonesia',
-                    'IPAS',
-                    'IPS',
-                    'PPKn',
-                    'PJOK',
-                    'SBdP',
-                    'Bahasa inggris',
-                    'Bahasa Jawa'
-                ];
-                
                 const mapelList = Object.keys(mapelMap).sort((a, b) => {
-                    const idxA = urutanMapel.indexOf(a);
-                    const idxB = urutanMapel.indexOf(b);
+                    const idxA = URUTAN_MAPEL.indexOf(a);
+                    const idxB = URUTAN_MAPEL.indexOf(b);
                     if (idxA === -1 && idxB === -1) return a.localeCompare(b);
                     if (idxA === -1) return 1;
                     if (idxB === -1) return -1;
                     return idxA - idxB;
                 });
-                
+
                 // ========== HITUNG RATA-RATA ==========
                 let totalNilai = 0;
                 let jumlahMapel = 0;
-                
+
                 // ========== RENDER TABEL ==========
                 let rowsHtml = '';
                 mapelList.forEach((mapel, index) => {
@@ -594,16 +563,16 @@
                     const nilaiPG  = data.nilaiPG  || 0;
                     const nilaiPGK = data.nilaiPGK || 0;
                     const nilaiBS  = data.nilaiBS  || 0;
-                    
+
                     const totalPG  = data.totalPG  || 0;
                     const totalPGK = data.totalPGK || 0;
                     const totalBS  = data.totalBS  || 0;
-                    
+
                     const nilaiAkhir = data.nilaiAkhir || 0;
-                    
+
                     totalNilai += nilaiAkhir;
                     jumlahMapel++;
-                    
+
                     rowsHtml += `
                         <tr>
                             <td>${index + 1}</td>
@@ -619,9 +588,9 @@
                         </tr>
                     `;
                 });
-                
+
                 const rataRata = jumlahMapel > 0 ? Math.round(totalNilai / jumlahMapel) : 0;
-                
+
                 let resultsHtml = `
                     <div class="result-scroll">
                         <table class="result-table">
@@ -650,20 +619,20 @@
                     </div>
                 `;
                 resultContent.innerHTML = resultsHtml;
-                
+
             } catch (error) {
                 console.error('Error:', error);
                 resultContent.innerHTML = `<div class="no-result">⚠️ Terjadi kesalahan: ${error.message}</div>`;
             }
         }
-        
+
         function escapeHtml(text) {
             if (!text) return '';
             const div = document.createElement('div');
             div.textContent = text;
             return div.innerHTML;
         }
-        
+
         document.getElementById('searchNIS').addEventListener('keypress', function(e) {
             if (e.key === 'Enter') cariHasilUjian();
         });
